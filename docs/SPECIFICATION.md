@@ -98,7 +98,7 @@ On November 19, 2026 Kevin sent Travis seven AI design concepts from Mattrick an
 
 Travis's response, November 30, 2026, verbatim: "I think front runners are attached. If I make some AI photos that look decent with logo on vehicles or employees, can you add a rotating photo function so there is some movement? See below for most of the others."
 
-- His front runner picks are the files attached to that November 30 email. The mail tool used to compile this document cannot extract attachments from his Hotmail thread, so the specific picks are recorded here as "attached to his November 30, 2026 email" and the seven candidates above are catalogued so they can be matched against those files.
+- His front runner picks, confirmed on December 3, 2026 when Kevin supplied the actual attachments from that email and they were matched against the seven concepts above: concept 2 (762c9785-f408-4e5c-8ab3-d82285b9ea77.png, "Government solutions. Built around the mission"), concept 3 (image (1).jpg, "Built around the mission," Defend / Deter / Deliver), and concept 6 (photo_2026-11-18_14-39-40.jpg, the editorial "Built for the moments that matter"). The fourth attachment on the email was his headshot photo, the one promised in his questionnaire answers.
 - Rotating photo function: requested, so the site has some movement; he plans to supply AI photos with the logo on vehicles or employees.
 - Scroll through example, sent November 30, 2026 with the words "In terms of the other images things like this to scroll through": an AI photo (Gemini_Generated_Image_c7gyrtc7gyrtc7gy.jpeg) of a white SUV with the TEGEX logo on its door, parked in front of a government building with a US flag. This is his example of the branded vehicle imagery he wants in the rotating or scrolling set.
 
@@ -114,8 +114,6 @@ Travis's response, November 30, 2026, verbatim: "I think front runners are attac
 ## 7. Open items awaiting Travis
 
 - Short bio, promised separately.
-- His photo, attached to the November 30 email (same extraction limit as the front runner images).
-- Front runner image files, attached to the November 30 email.
 - AI photos with logo on vehicles or employees, for the rotating photo function, in progress on his side.
 - Service area, to be added as the company expands.
 - Partners, testimonials, and past performance detail, later by his choice.
