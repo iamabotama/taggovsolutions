@@ -1,0 +1,121 @@
+# TAG / TEGEX Government Solutions, Website Specification
+
+Compiled by VF Tech on December 3, 2026, from Travis Grooms' own emails and the November 16, 2026 meeting recap. Everything in this document is in Travis's words or taken directly from material he supplied; it is the client input of record for this project. Sources: his emails of September 23 to October 20, 2026 (logo and brand thread with Tim Nicholson of Bekinder Consulting, forwarded to Kevin), November 3, 2026, November 30, 2026 (questionnaire answers and design feedback), and December 3, 2026, plus the Calendly recap of the November 16, 2026 meeting.
+
+## 1. Company facts (from Travis, November 30, 2026)
+
+- Legal name: Exsupero, Inc. dba TEGEX Government Solutions.
+- Administrator and owner email: tgrooms@tegexgov.com.
+- Domain: he has his domain through Microsoft; www.tegexgov.com. He asked Kevin to tell him what he needs to do to point it at the new site.
+- Contact for the site, for now: Venice, FL and his email. Hours Monday to Friday, 8 am to 6 pm. Phone 941-390-5146.
+- Service area: leave off for now; add as the company expands.
+- UEI: XDG7RKLY1AR1. CAGE: 277AC9 (as he wrote it).
+- NAICS: primary 561612; secondary 541611, 561499, 561110, 561210, 561990.
+- Certifications: SB, VOSB; working on SDVOSB now to add.
+- Contract vehicles: none as of now.
+- Insurance: General Liability and Work Comp minimums to meet government requirements.
+- Capability statement: he has not put one together; Kevin can create a one-page version from the site content.
+- About Travis: 20 years in government contracting, in operations management and business development roles; 4 years in the US Army. A short bio is coming separately. A photo of him was attached to his November 30 email.
+
+## 2. Brand
+
+### Name and logo
+
+- The working name is TEGEX Government Solutions. In his questionnaire answers Travis wrote, on final logo confirmation: "Yes. The TAGEX dropped based on feedback from a few people."
+- Logo direction, in his words across September and October 2026:
+  - September 23: he needs a logo and a website; his AI work is meant to show his direction for the palette and logo/branding; he was waiting on one registration hurdle before putting money into it.
+  - September 26: the last "refined" version of his logo thinking, unless or until he changes the name; he was only looking at the color palette and the logo/name for the corporate brand, using AI as a mock up, and welcomed brand marketing thoughts. A second mock up the same day was the one he expected to develop from.
+  - October 15: "I like the subsidiary possibility."
+  - October 19, on Tim's logo concepts: "Maybe the capitol can go in the g. Otherwise like 1 or 2 the best."
+  - October 20, on a clean and angular concept: "Fine with that but prefer the darker patch background. Can we change the pyramid to the triangle with capitol you had in other"
+
+### Color palette (from Travis's own brand sheet)
+
+These are the exact values from the brand PDF Travis supplied (kept in this repo at site/assets/brand-collateral.pdf). The finished site must use these exact colors.
+
+| Color | HEX | CMYK |
+| --- | --- | --- |
+| Navy | #0F2447 | 100, 87, 41, 45 |
+| Gold | #BE9042 | 25, 42, 87, 4 |
+| Slate | #525E70 | 72, 58, 40, 18 |
+| Gray | #A7A9AC | 0, 0, 0, 40 |
+| Red | #8E1A29 | 28, 100, 85, 29 |
+
+All five are process (CMYK) colors on his sheet.
+
+### Social
+
+- LinkedIn company page, sent by Travis on December 3, 2026: https://www.linkedin.com/company/tegex-government-solutions
+
+## 3. Scope agreed
+
+From the November 16, 2026 meeting and Travis's November 3, 2026 email:
+
+- Start with a simple online presence: a splash page with a few additional tabs, to establish credibility with government audiences. In his words, October 20: "Need a basic online presence but don't want it to look super cheap either."
+- November 3, in his words: "Yes simple online presence to start. Will need to tie in career section and ADP applications at some point down the road. A contact form would be helpful. The rest I don't need at this stage."
+- A contact form is wanted now, per his November 3 email. On hiring (question 8), he wants a careers section linked, growing to an ADP account.
+- Deferred until the business grows: careers section and HR onboarding (ADP), client portal, and other advanced functions.
+- Build and handover model he chose: GitHub repository and GitHub Pages hosting with automatic deployment, his existing domain pointed at the site, full handover of accounts and code so he owns everything. Agreed initial work: about two hours at $250 per hour, including design iterations until he is satisfied; initial invoice $250.
+- The $350 per month subscription (AI editing agent, four hours of Kevin's time, hosting and domain) was offered and Travis opted against it for now because current revenue does not support it; he expects to need ongoing support later.
+
+## 4. Questionnaire answers (Travis, November 30, 2026)
+
+Kevin's November 19, 2026 email asked eight questions; Travis answered inline in his November 30 reply. His answers, verbatim:
+
+1. Domain access: "I have the domain through Microsoft. Www.tegexgov.com. Let me know what I need to do here."
+2. Administrator email: "tgrooms@tegexgov.com"
+3. Company basics:
+   - Legal name: "Exsupero, Inc. dba TEGEX Government Solutions."
+   - Logo confirmation: "Yes. The TAGEX dropped based on feedback from a few people."
+   - Contact: "For now, Venice, FL and my email. M-F 8 am - 6pm. 941-390-5146"
+   - Service area: "Leave off for now. As we expand will add"
+4. Government contracting details:
+   - "UEI: XDG7RKLY1AR1. CAGE: 277AC9"
+   - "NAICS codes you work under: Primary 561612. Secondary 541611, 561499, 561110, 561210, 561990"
+   - Certifications: "SB, VOSB, working on SDVOSB now for add"
+   - Contract vehicles: "None as of now"
+   - Licenses and insurance: "General Liabiltiy and Work Comp minimums to meet government requirements." (spelling as written)
+   - Capability statement: "I haven't put one together."
+5. About you:
+   - Bio: "I will work on and send separate"
+   - Background: "20 years in the government contracting working in both operations management and business development roles. 4 years in the US Army"
+   - Photo: "Attached"
+6. Experience and credibility: partners and teaming partners, "Wait for later". Past performance, testimonials, and team photos were left unanswered.
+7. Social media: "I will work on LinkedIn page to attach." (Sent December 3, 2026; see section 2.)
+8. Hiring: "Will link a career section with growth to ADP account."
+
+## 5. Design concepts and his image feedback
+
+On November 19, 2026 Kevin sent Travis seven AI design concepts from Mattrick and asked him to pick a direction. The seven, as sent (files kept with VF Tech):
+
+1. photo_2026-11-18_14-39-45.jpg: services homepage, "Find the right capability for the mission," search bar and service filter chips, Capitol photo at top right, cards for Security Services, Facilities Solutions, Program Support, and Logistics & Operations.
+2. 762c9785-f408-4e5c-8ab3-d82285b9ea77.png: homepage, "Government solutions. Built around the mission," framed Capitol hero photo with the TEGEX logo over it, values strip (Mission Ready, People First, Operational Excellence, Trusted Partnership), Security and Facilities cards.
+3. image (1).jpg: homepage, "Built around the mission," navy and red layout, full Capitol front photo, Defend / Deter / Deliver footer trio.
+4. photo_2026-11-18_14-39-38 (2).jpg: homepage, "Capabilities built for mission success," Capitol hero, left capability menu, service cards, red "Ready when the mission calls" band at the bottom.
+5. photo_2026-11-18_14-39-43.jpg: editorial homepage, "Solutions that stand the test of time," cream background, dark navy left rail, black and white Capitol photo.
+6. photo_2026-11-18_14-39-40.jpg: editorial homepage, "Built for the moments that matter," grayscale Capitol, dark navy left rail.
+7. photo_2026-11-18_14-39-39.jpg: client portal dashboard mock up ("Mission Control"), not a homepage; included so Travis could see the portal direction.
+
+Travis's response, November 30, 2026, verbatim: "I think front runners are attached. If I make some AI photos that look decent with logo on vehicles or employees, can you add a rotating photo function so there is some movement? See below for most of the others."
+
+- His front runner picks are the files attached to that November 30 email. The mail tool used to compile this document cannot extract attachments from his Hotmail thread, so the specific picks are recorded here as "attached to his November 30, 2026 email" and the seven candidates above are catalogued so they can be matched against those files.
+- Rotating photo function: requested, so the site has some movement; he plans to supply AI photos with the logo on vehicles or employees.
+- Scroll through example, sent November 30, 2026 with the words "In terms of the other images things like this to scroll through": an AI photo (Gemini_Generated_Image_c7gyrtc7gyrtc7gy.jpeg) of a white SUV with the TEGEX logo on its door, parked in front of a government building with a US flag. This is his example of the branded vehicle imagery he wants in the rotating or scrolling set.
+
+## 6. Feedback log
+
+- September 23 to October 20, 2026: logo and palette direction, section 2 above.
+- October 20, 2026: "Let me know about website and costs. Need a basic online presence but don't want it to look super cheap either."
+- November 3, 2026: scope answer, section 3 above.
+- November 20, 2026, on the design concepts: "Received both. Thanks. I will take a deeper look this weekend and get back to you."
+- November 30, 2026: questionnaire answers (section 4) and image feedback (section 5).
+- December 3, 2026: sent the LinkedIn company page link. Later the same day, after Kevin told him an initial draft site would be out within 48 hours: "Thanks Kevin."
+
+## 7. Open items awaiting Travis
+
+- Short bio, promised separately.
+- His photo, attached to the November 30 email (same extraction limit as the front runner images).
+- Front runner image files, attached to the November 30 email.
+- AI photos with logo on vehicles or employees, for the rotating photo function, in progress on his side.
+- Service area, to be added as the company expands.
+- Partners, testimonials, and past performance detail, later by his choice.
