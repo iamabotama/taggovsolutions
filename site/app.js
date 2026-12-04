@@ -147,3 +147,28 @@ document.querySelector('#restart-contact').addEventListener('click', () => {
   emailInput.focus();
 });
 document.querySelector('#copyright-year').textContent = String(new Date().getFullYear());
+
+const rotator = document.querySelector('[data-rotator]');
+if (rotator) {
+  const slides = Array.from(rotator.querySelectorAll('.rotator-slide'));
+  const dots = Array.from(rotator.querySelectorAll('.rotator-dot'));
+  let current = 0;
+  let timer = null;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(index) {
+    current = index;
+    slides.forEach((slide, i) => slide.classList.toggle('is-active', i === index));
+    dots.forEach((dot, i) => dot.classList.toggle('is-active', i === index));
+  }
+  function start() {
+    if (reduceMotion || slides.length < 2 || timer) return;
+    timer = window.setInterval(() => show((current + 1) % slides.length), 5000);
+  }
+  function stop() { window.clearInterval(timer); timer = null; }
+  dots.forEach(dot => dot.addEventListener('click', () => { stop(); show(Number(dot.dataset.slide)); start(); }));
+  rotator.addEventListener('mouseenter', stop);
+  rotator.addEventListener('mouseleave', start);
+  rotator.addEventListener('focusin', stop);
+  rotator.addEventListener('focusout', start);
+  start();
+}
