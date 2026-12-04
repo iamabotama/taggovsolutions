@@ -102,7 +102,15 @@ Travis's response, November 30, 2026, verbatim: "I think front runners are attac
 - Rotating photo function: requested, so the site has some movement; he plans to supply AI photos with the logo on vehicles or employees.
 - Scroll through example, sent November 30, 2026 with the words "In terms of the other images things like this to scroll through": an AI photo (Gemini_Generated_Image_c7gyrtc7gyrtc7gy.jpeg) of a white SUV with the TEGEX logo on its door, parked in front of a government building with a US flag. This is his example of the branded vehicle imagery he wants in the rotating or scrolling set.
 
-## 6. Feedback log
+## 6. Design direction (Kevin's decision, December 3, 2026)
+
+- Primary direction: front runner 1, concept 2 (762c9785-f408-4e5c-8ab3-d82285b9ea77.png, "Government solutions. Built around the mission"). Kevin's read: it feels the most modern and relevant of the three, and aligns best with a mobile experience.
+- Pull in aspects of the other front runners: the Defend / Deter / Deliver strip and red accent from concept 3, and the editorial confidence of concept 6.
+- The site must use Travis's exact palette from section 2 (navy #0F2447, gold #BE9042, slate #525E70, gray #A7A9AC, red #8E1A29). The earlier proof of concept used a different gold (#C99B42) and slate (#293F57); those are superseded.
+- Include Travis's headshot photo and his TEGEX vehicle photo (the scroll through example in section 5), and the rotating photo function he asked for.
+- Implementation is staged on the repo branch concept-1-lean (site/index.html, site/styles.css, site/app.js) for Kevin's review before it merges to main. The two new image assets (site/assets/travis-grooms.jpg, site/assets/tegex-vehicle.jpg) are prepared locally; the GitHub connector cannot push binary files, so they land in the repo by Kevin's web upload or a token push.
+
+## 7. Feedback log
 
 - September 23 to October 20, 2026: logo and palette direction, section 2 above.
 - October 20, 2026: "Let me know about website and costs. Need a basic online presence but don't want it to look super cheap either."
@@ -111,7 +119,7 @@ Travis's response, November 30, 2026, verbatim: "I think front runners are attac
 - November 30, 2026: questionnaire answers (section 4) and image feedback (section 5).
 - December 3, 2026: sent the LinkedIn company page link. Later the same day, after Kevin told him an initial draft site would be out within 48 hours: "Thanks Kevin."
 
-## 7. Open items awaiting Travis
+## 8. Open items awaiting Travis
 
 - Short bio, promised separately.
 - AI photos with logo on vehicles or employees, for the rotating photo function, in progress on his side.
