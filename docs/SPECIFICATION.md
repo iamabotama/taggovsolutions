@@ -1,5 +1,7 @@
 # TAG / TEGEX Government Solutions, Website Specification
 
+> Build instructions now live in `docs/DEVELOPMENT_SPEC.md`, and open questions in `docs/QUESTIONS_FOR_TRAVIS.md`. This file remains the client brief: Travis's own input and the design history.
+
 Compiled by VF Tech on December 3, 2026, from Travis Grooms' own emails and the November 16, 2026 meeting recap. Everything in this document is in Travis's words or taken directly from material he supplied; it is the client input of record for this project. Sources: his emails of September 23 to October 20, 2026 (logo and brand thread with Tim Nicholson of Bekinder Consulting, forwarded to Kevin), November 3, 2026, November 30, 2026 (questionnaire answers and design feedback), and December 3, 2026, plus the Calendly recap of the November 16, 2026 meeting.
 
 ## 1. Company facts (from Travis, November 30, 2026)
@@ -133,7 +135,8 @@ Travis's response, November 30, 2026, verbatim: "I think front runners are attac
 This specification is the handoff document for design and build work on this site, including mock ups by other designers or systems. Everything needed:
 
 - This file: docs/SPECIFICATION.md in iamabotama/taggovsolutions (company facts, exact palette, scope and terms, questionnaire, concept catalogue, design direction, modernization rules).
-- docs/INTERVIEW_QUESTIONS.md in the same repo: the content gaps to close with Travis (bio, licensing, past performance, partnerships, service definitions, field standard confirmations).
+- docs/DEVELOPMENT_SPEC.md in the same repo: the build specification (page structure, typography, images, technical requirements, launch checklist). It supersedes the design direction here wherever they differ.
+- docs/QUESTIONS_FOR_TRAVIS.md in the same repo: every open question for Travis, with launch blockers marked. It replaces the former INTERVIEW_QUESTIONS.md.
 - Reference build: branch concept-1-lean, site/index.html, site/styles.css, site/app.js. It implements the concept 1 direction with the exact palette, the credentials band, the Capitol watermark, the vehicle led hero, the Field standards section, and flat modern buttons. It is a reference, not a constraint; better mock ups are welcome as long as they honor sections 2 and 6.
 - Assets in the repo: site/assets/brand-collateral.pdf (his brand sheet), brand-logo.svg, brand-mark.svg, capitol-clean.webp, capitol.webp, security-badge.svg, reference-icons/.
 - Assets not yet in the repo (the connector cannot push binary files): site/assets/travis-grooms.jpg (his headshot) and site/assets/tegex-vehicle.jpg (his vehicle photo, cropped and color cleaned). They land by web upload or a token push before the branch can merge.

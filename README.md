@@ -14,7 +14,15 @@ Open http://localhost:3000. Deploy the contents of `site/` to any static host. N
 
 ## Structure
 
-`site/index.html` contains the semantic page and dialogs; `site/styles.css` contains responsive navy/gold styling; `site/app.js` contains accessible demo interactions. `site/assets/` contains the supplied PDF logo, cropped reference medallions, cleaned Capitol image, and downloadable original brand sheet. `docs/` contains migration instructions and production recommendations.
+`site/index.html` contains the semantic page and dialogs; `site/styles.css` contains responsive navy/gold styling; `site/app.js` contains accessible demo interactions. `site/assets/` contains the supplied PDF logo, cropped reference medallions, cleaned Capitol image, and downloadable original brand sheet. `docs/` contains the project documentation:
+
+- `docs/DEVELOPMENT_SPEC.md`: the build specification for the production site (start here).
+- `docs/QUESTIONS_FOR_TRAVIS.md`: open questions for the client, with launch blockers marked.
+- `docs/SPECIFICATION.md`: the client brief, in Travis's own words, plus design history.
+- `docs/travis-emails-compiled.md`: every email from Travis, verbatim.
+- `docs/GITHUB_PAGES.md` and `docs/PRODUCTION_READINESS.md`: hosting and production notes.
+
+The company name is now TEGEX Government Solutions; the current build still reflects the earlier proof of concept until it is rebuilt to `docs/DEVELOPMENT_SPEC.md`.
 
 ## Demonstration boundaries
 
