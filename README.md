@@ -20,6 +20,7 @@ Open http://localhost:3000. Deploy the contents of `site/` to any static host. N
 - `docs/QUESTIONS_FOR_TRAVIS.md`: open questions for the client, with launch blockers marked.
 - `docs/SPECIFICATION.md`: the client brief, in Travis's own words, plus design history.
 - `docs/travis-emails-compiled.md`: every email from Travis, verbatim.
+- `site/assets/stock/`: licensed Adobe Stock photos (ID in each filename), for this website only. Usage guidance is in `docs/DEVELOPMENT_SPEC.md` section 5.
 - `docs/design-concepts/`: Travis's front-runner design concepts (concepts 3 and 6 from SPECIFICATION.md section 5), for visual reference only.
 - `docs/GITHUB_PAGES.md` and `docs/PRODUCTION_READINESS.md`: hosting and production notes.
 
