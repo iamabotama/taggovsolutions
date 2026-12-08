@@ -2,7 +2,7 @@
 
 A dependency-free, responsive single-page website based on the supplied navy-and-gold collateral. The official PDF's TEGEX artwork is intentionally displayed temporarily while page copy and copyright use TAG Government Solutions, as requested.
 
-The latest revision uses larger, higher-contrast text, 16–17px service bullets, metallic-gold accents, and the bold icon medallions extracted directly from the supplied reference. The Capitol-and-flag image is a cleaned derivative of the supplied artwork with stray lettering removed. No independent stock imagery is used. The page has no visible builder credit.
+The latest revision uses larger, higher-contrast text, 16–17px service bullets, metallic-gold accents, and the bold icon medallions extracted directly from the supplied reference. The Capitol-and-flag image is a cleaned derivative of the supplied artwork with stray lettering removed. That build used no stock imagery; licensed stock photos have since been added for the rebuild (see below). The page has no visible builder credit.
 
 ## Run locally
 
