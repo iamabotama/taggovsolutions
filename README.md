@@ -1,41 +1,51 @@
-# TAG Government Solutions — proof of concept
+# TEGEX Government Solutions — website
 
-A dependency-free, responsive single-page website based on the supplied navy-and-gold collateral. The official PDF's TEGEX artwork is intentionally displayed temporarily while page copy and copyright use TAG Government Solutions, as requested.
-
-The latest revision uses larger, higher-contrast text, 16–17px service bullets, metallic-gold accents, and the bold icon medallions extracted directly from the supplied reference. The Capitol-and-flag image is a cleaned derivative of the supplied artwork with stray lettering removed. That build used no stock imagery; licensed stock photos have since been added for the rebuild (see below). The page has no visible builder credit.
+A dependency-free, responsive single-page marketing site for Exsupero, Inc. dba TEGEX Government Solutions. It is static HTML, CSS, and vanilla JavaScript with no build step. The default design is a monochrome editorial look; a single control switches the whole page to the client's navy-and-gold brand palette. Photography supplies the color in both themes.
 
 ## Run locally
 
 ```sh
-python3 -m http.server 3000 --bind 0.0.0.0 --directory site
+python3 -m http.server 3000 --directory site
 ```
 
-Open http://localhost:3000. Deploy the contents of `site/` to any static host. No installation, compilation, database, or backend is required. All asset URLs are relative so the page works under a GitHub Pages repository path or at a custom-domain root.
+Open http://localhost:3000. Deploy the contents of `site/` to any static host. All asset paths are relative, so the page works at a repository path or a custom-domain root.
 
 ## Structure
 
-`site/index.html` contains the semantic page and dialogs; `site/styles.css` contains responsive navy/gold styling; `site/app.js` contains accessible demo interactions. `site/assets/` contains the supplied PDF logo, cropped reference medallions, cleaned Capitol image, and downloadable original brand sheet. `docs/` contains the project documentation:
+`site/index.html` contains the semantic page, the SVG icon sprite, and the two dialogs. `site/styles.css` contains both themes; the mono palette is defined in `:root` and the brand overrides under `html[data-theme="brand"]`. `site/app.js` contains the theme switch, mobile menu, contact sheet, hero carousel, scroll progress, active navigation, and footer year.
 
-- `docs/DEVELOPMENT_SPEC.md`: the build specification for the production site (start here).
-- `docs/QUESTIONS_FOR_TRAVIS.md`: open questions for the client, with launch blockers marked.
-- `docs/SPECIFICATION.md`: the client brief, in Travis's own words, plus design history.
-- `docs/travis-emails-compiled.md`: every email from Travis, verbatim.
-- `site/assets/stock/`: licensed Adobe Stock photos (ID in each filename), for this website only. Usage guidance is in `docs/DEVELOPMENT_SPEC.md` section 5.
-- `docs/design-concepts/`: Travis's front-runner design concepts (concepts 3 and 6 from SPECIFICATION.md section 5), for visual reference only.
-- `docs/GITHUB_PAGES.md` and `docs/PRODUCTION_READINESS.md`: hosting and production notes.
+`site/assets/` contains the logos, licensed stock photos (Adobe Stock IDs in the filenames), the founder portrait crops, the social card, and the touch icon. `site/manus-routes.json` sets the page title. The project documentation remains in `docs/`, beginning with `docs/DEVELOPMENT_SPEC.md`.
 
-The company name is now TEGEX Government Solutions; the current build still reflects the earlier proof of concept until it is rebuilt to `docs/DEVELOPMENT_SPEC.md`.
+## The Mono / Brand switch
 
-## Demonstration boundaries
+The control lives in the site configuration near the top of `site/index.html`:
 
-The login opens an explanation only; it does not accept credentials or authenticate. The contact dialog starts with an email address, progressively reveals name, organization, service, and message fields, and discards entries on completion or dismissal. It has no form action, network call, analytics event, cookie, browser storage, or server submission. Explicit demo notices appear before entry and on completion. The working footer mailto link separately opens the visitor's email app; it is not a submission backend.
+```js
+window.TEGEX_CONFIG = {
+  themeSwitcher: true,
+  defaultTheme: "mono",
+  showDraftFieldStandards: true
+};
+```
 
-Do not enter sensitive information. The demo notices are not a production privacy policy. Hosting providers may retain ordinary request logs.
+With `themeSwitcher: true`, a **Mono / Brand** pill appears in the desktop header and in the mobile menu. Clicking it switches the palette, and the visitor's choice is remembered in `localStorage` under `tegex-theme`.
 
-## Hosting and deployment
+To turn the button off later, change `themeSwitcher` to `false`. Both pills disappear and the site uses `defaultTheme`; any stored visitor preference is ignored. No other code changes are needed.
 
-The source repository is `iamabotama/taggovsolutions`; the Pages repository is `iamabotama/taggovsolutions.io`. The source repository's existing `.github/workflows/deploy-pages.yml` runs on pushes to `main`, selects `site/` for this dependency-free version, and copies the deployable files to the Pages repository. It uses the repository's `PAGES_DEPLOY_KEY` secret and preserves Git metadata and the custom-domain file during synchronization.
+`defaultTheme` accepts `"mono"` or `"brand"`. It is the look when no stored choice exists, and the forced look when the switch is off.
 
-The workflow sets `taggovsolutions.io` as its custom-domain value. Actual public hosting still depends on a successful workflow run, Pages configuration, and correct DNS. See `docs/GITHUB_PAGES.md`. This revision does not change the deployment workflow, Pages settings, or DNS.
+## Draft content and launch blockers
 
-No credentials belong in source files, public repositories, build output, or Git URLs. Replace the token shared in chat with a fine-grained credential limited to the intended repositories and required operations.
+`showDraftFieldStandards` controls the **How we run a post.** section. It is `true` for review; set it to `false` to hide the section until Travis confirms the four claims. The section is also marked with an HTML comment in `site/index.html`.
+
+The credentials band shows `[CAGE]` because the client-supplied CAGE value, `277AC9`, is six characters rather than the standard five. Confirm the code on SAM.gov and replace the placeholder before launch. The placeholder is marked with an HTML comment.
+
+The hero uses licensed stock photography. Travis's branded vehicle photo was not used because it has not been verified for the site; a confirmed photo can replace the Capitol slide later.
+
+The site is deliberately `noindex, nofollow`, and `site/robots.txt` disallows all crawlers until launch. Remove both at launch. The absolute `og:url`, `og:image`, and JSON-LD URLs point to `taggovsolutions.io`; update them if the launch domain changes.
+
+## Deployment
+
+The source repository is `iamabotama/taggovsolutions`; the Pages repository is `iamabotama/taggovsolutions.io`. The workflow in `.github/workflows/deploy-pages.yml` deploys `site/` when `main` is pushed, or when it is run manually.
+
+This build is on the `mono-brand-theme` branch. Pushing the branch does **not** deploy it. Review it with the compare link, then merge to `main` when approved. No workflow, Pages setting, or DNS change is part of this branch.
