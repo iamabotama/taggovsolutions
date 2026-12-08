@@ -55,7 +55,7 @@ This list replaces and expands `docs/INTERVIEW_QUESTIONS.md`.
 
 31. Your bio: two or three short paragraphs is plenty. Army years, the move into government contracting, the roles since, and why you started TEGEX.
 32. Is anyone else on the leadership team, or advising you, who should appear on the site?
-33. Headshot: Kevin is preparing a cleaner background for your photo. Any preference (navy studio backdrop, office setting, outdoors near a government building)?
+33. Headshot: we have two versions of your photo with new backgrounds (a glass office lobby and outside a modern office building). Which do you prefer?
 34. Do you have a personal LinkedIn profile you'd like linked from your bio?
 
 ## 7. Photos and media
