@@ -9,10 +9,10 @@ Last updated: December 8, 2026.
 - [ ] **Show the real CAGE code.** Replace the `[CAGE]` placeholder in the credentials band with **27AC9** (confirmed by Travis, Dec 8, 2026). Remove the stale HTML comment that references the old six-character value.
 - [ ] **Fix the certification wording.** Travis's VOSB/SDVOSB application is in with SBA and under review (Dec 8, 2026); he is not certified yet. The site must say "veteran-owned small business" in plain language and must not present VOSB or SDVOSB as a held certification.
 - [ ] **Add Travis's car photo to the hero carousel.** Kevin told Travis (Dec 8, 2026) it goes in shortly.
+- [ ] **Make Brand the permanent look.** Travis chose the Brand theme (his navy, gold, slate and red colors) over Mono (Dec 8, 2026). Set Brand as the site's theme and turn the theme switcher off. **Keep the theme abstraction in the code**: themes stay configuration, not hard-coded styling, so the look can be changed or modernized later without a rebuild. Mono stays in the codebase as an available theme.
 
 ## Waiting on Travis
 
-- [ ] **Theme choice.** Travis to pick Mono or Brand. Once he picks, remove the theme switcher and make the chosen design permanent.
 - [ ] **Field standards (Question 50).** The "How we run a post" section stays marked draft until Travis confirms the four standards: written post orders for every site; supervisors check posts in person and checks are logged; incidents reported the same shift; insurance at or above government minimums.
 - [ ] **Bio (Question 31).** Travis promised a short bio; not yet received.
 - [ ] **SBA decision.** When Travis confirms the VOSB/SDVOSB application is approved, update the credentials band and wording to show the certification.
@@ -26,3 +26,4 @@ Last updated: December 8, 2026.
 
 - [x] CAGE code confirmed: 27AC9 (Travis, Dec 8, 2026).
 - [x] Certification status confirmed: VOSB/SDVOSB application in with SBA, under review (Travis, Dec 8, 2026).
+- [x] Theme decided: Brand, Travis's colors, over Mono (Travis, Dec 8, 2026).
