@@ -4,13 +4,18 @@ Compiled by VF Tech, December 7, 2026. These are the open questions for the TEGE
 
 This list replaces and expands `docs/INTERVIEW_QUESTIONS.md`.
 
+Answers received from Travis are recorded inline, dated, so this file stays the single source of truth. Work items that come out of the answers live in `docs/REMAINING_ITEMS.md`.
+
 ---
 
 ## 1. Verification (quick, but needed before launch)
 
 1. **[Launch blocker]** Your CAGE code came through as "277AC9", which is six characters. CAGE codes are always five. Can you send the correct code? The fastest way is a screenshot of your SAM.gov entity page (sam.gov, search your UEI), which also confirms everything else we list.
+   **Answered (Dec 8, 2026): the CAGE code is 27AC9.** The earlier "277AC9" had an extra digit. The site can now show 27AC9 instead of the placeholder.
 2. **[Launch blocker]** Do you hold SBA VetCert certification as a VOSB? Since February 2026, "VOSB" on a website reads as an SBA certification. If you're certified, we'll show it as a credential. If not yet, we'll say "veteran-owned small business" in plain language, which is accurate and still valuable.
+   **Answered (Dec 8, 2026): not yet certified.** His VOSB and SDVOSB application is in with SBA and under review. Until it is approved, the site says "veteran-owned small business" in plain language and does not claim the certification.
 3. Where is your SDVOSB application right now, and roughly when do you expect a decision? We'll keep it off the site until it's approved, then add it.
+   **Answered (Dec 8, 2026): the application is in with SBA and under review; no decision date given.** Keep SDVOSB off the site until Travis confirms approval, then add it (see Remaining Items).
 4. Are you pursuing anything else: 8(a), HUBZone, a GSA Schedule, or a specific IDIQ?
 
 ## 2. Name, brand and message
