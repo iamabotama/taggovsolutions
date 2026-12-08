@@ -9,7 +9,7 @@ Prepared by VF Tech, December 7, 2026. This is the build specification for the f
 3. This document (build decisions made by VF Tech on his behalf).
 4. `docs/SPECIFICATION.md` (client brief, design history, modernization rules).
 
-Where this document and an earlier build or concept disagree, this document wins. Open questions for Travis are in `docs/QUESTIONS_FOR_TRAVIS.md`.
+Visual references: Travis's front-runner concepts are in `docs/design-concepts/`. Concept 6 shows the editorial confidence and typographic scale to aim for; concept 3 shows the Defend / Deter / Deliver strip and the red accent. They are mood references, not layouts to copy: use their tone, not their fonts, nav items or copy. Where this document and an earlier build or concept disagree, this document wins. Open questions for Travis are in `docs/QUESTIONS_FOR_TRAVIS.md`.
 
 ---
 
