@@ -51,11 +51,11 @@ Three subtle canvas animations sit behind dark sections. Each is one standalone 
 
 | File | Attribute | Section |
 | --- | --- | --- |
-| `fx/fx-surveillance.js` | `data-fx="surveillance"` | Hero: radar sweep, contact pings, sonar rings, scan line |
+| `fx/fx-surveillance.js` | `data-fx="surveillance"` | Hero: radar sweep that reveals and pings contacts, sonar rings |
 | `fx/fx-cyber.js` | `data-fx="cyber"` | Field standards: hex fragments, hash strings, node network |
 | `fx/fx-ballistics.js` | `data-fx="ballistics"` | Careers: tracers, reticles, rangefinder ruler |
 
-To move an effect, move its `data-fx` attribute to another dark section. To remove one, delete the attribute or the file's `<script>` tag. To turn them all off, set `backgroundEffects: false`. Optional tuning attributes (`data-fx-opacity`, `data-fx-density`, `data-fx-avoid`, and per-effect options) are documented at the top of each file. The effects keep clear of headings, text and photos, do not run for visitors who prefer reduced motion, pause off screen, and stay blank on light backgrounds.
+To move an effect, move its `data-fx` attribute to another dark section. To remove one, delete the attribute or the file's `<script>` tag. To turn them all off, set `backgroundEffects: false`. Optional tuning attributes (`data-fx-opacity`, `data-fx-density`, `data-fx-avoid`, and per-effect options) are documented at the top of each file. Everything appears in the part of the section that is on screen, so the effects stay visible on phones. The effects keep clear of headings, text and photos, do not run for visitors who prefer reduced motion, pause off screen, and stay blank on light backgrounds.
 
 The site is deliberately `noindex, nofollow`, and `site/robots.txt` disallows all crawlers until launch. Remove both at launch. The absolute `og:url`, `og:image`, and JSON-LD URLs point to `taggovsolutions.io`; update them if the launch domain changes.
 
