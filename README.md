@@ -22,11 +22,14 @@ The control lives in the site configuration near the top of `site/index.html`:
 
 ```js
 window.TEGEX_CONFIG = {
-  themeSwitcher: true,
-  defaultTheme: "mono",
-  showDraftFieldStandards: true
+  themeSwitcher: false,
+  defaultTheme: "brand",
+  showDraftFieldStandards: true,
+  backgroundEffects: true
 };
 ```
+
+The site ships in the client's Brand theme with the switch off. Mono stays in the stylesheet as an available theme.
 
 With `themeSwitcher: true`, a **Mono / Brand** pill appears in the desktop header and in the mobile menu. Clicking it switches the palette, and the visitor's choice is remembered in `localStorage` under `tegex-theme`.
 
@@ -40,7 +43,19 @@ To turn the button off later, change `themeSwitcher` to `false`. Both pills disa
 
 The credentials band shows `[CAGE]` because the client-supplied CAGE value, `277AC9`, is six characters rather than the standard five. Confirm the code on SAM.gov and replace the placeholder before launch. The placeholder is marked with an HTML comment.
 
-The hero uses licensed stock photography. Travis's branded vehicle photo was not used because it has not been verified for the site; a confirmed photo can replace the Capitol slide later.
+The hero carousel opens on the TEGEX vehicle photo, followed by licensed stock photography. Careers uses the TEGEX range-training photo. Company photos live in `site/assets/photos/` as 800 and 1600 px WebP plus a 1600 px JPEG fallback.
+
+## Animated backgrounds
+
+Three subtle canvas animations sit behind dark sections. Each is one standalone file in `site/fx/` with no dependencies, attached by a `data-fx` attribute:
+
+| File | Attribute | Section |
+| --- | --- | --- |
+| `fx/fx-surveillance.js` | `data-fx="surveillance"` | Hero: radar sweep, contact pings, sonar rings, scan line |
+| `fx/fx-cyber.js` | `data-fx="cyber"` | Field standards: hex fragments, hash strings, node network |
+| `fx/fx-ballistics.js` | `data-fx="ballistics"` | Careers: tracers, reticles, rangefinder ruler |
+
+To move an effect, move its `data-fx` attribute to another dark section. To remove one, delete the attribute or the file's `<script>` tag. To turn them all off, set `backgroundEffects: false`. Optional tuning attributes (`data-fx-opacity`, `data-fx-density`, `data-fx-avoid`, and per-effect options) are documented at the top of each file. The effects keep clear of headings, text and photos, do not run for visitors who prefer reduced motion, pause off screen, and stay blank on light backgrounds.
 
 The site is deliberately `noindex, nofollow`, and `site/robots.txt` disallows all crawlers until launch. Remove both at launch. The absolute `og:url`, `og:image`, and JSON-LD URLs point to `taggovsolutions.io`; update them if the launch domain changes.
 

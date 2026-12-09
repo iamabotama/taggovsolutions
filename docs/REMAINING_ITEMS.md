@@ -2,14 +2,12 @@
 
 The working to-do list for the TEGEX Government Solutions site. Anyone picking up the site work should start here. Open questions for Travis live in `docs/QUESTIONS_FOR_TRAVIS.md`; when Travis answers one, the resulting work lands here.
 
-Last updated: December 8, 2026.
+Last updated: December 9, 2026.
 
 ## Ready to do now
 
 - [ ] **Show the real CAGE code.** Replace the `[CAGE]` placeholder in the credentials band with **27AC9** (confirmed by Travis, Dec 8, 2026). Remove the stale HTML comment that references the old six-character value.
 - [ ] **Fix the certification wording.** Travis's VOSB/SDVOSB application is in with SBA and under review (Dec 8, 2026); he is not certified yet. The site must say "veteran-owned small business" in plain language and must not present VOSB or SDVOSB as a held certification.
-- [ ] **Add Travis's car photo to the hero carousel.** Kevin told Travis (Dec 8, 2026) it goes in shortly.
-- [ ] **Make Brand the permanent look.** Travis chose the Brand theme (his navy, gold, slate and red colors) over Mono (Dec 8, 2026). Set Brand as the site's theme and turn the theme switcher off. **Keep the theme abstraction in the code**: themes stay configuration, not hard-coded styling, so the look can be changed or modernized later without a rebuild. Mono stays in the codebase as an available theme.
 
 ## Waiting on Travis
 
@@ -24,6 +22,9 @@ Last updated: December 8, 2026.
 
 ## Done
 
+- [x] Car photo added as the first hero slide; range-training photo added to Careers in full color (Dec 9, 2026). Note: the car photo shows stray text ("@BUINOX") under the door logo and on the plate; replace or retouch it before launch.
+- [x] Brand is the permanent look: `defaultTheme: "brand"`, `themeSwitcher: false`. Mono remains in the code as a theme (Dec 9, 2026).
+- [x] Animated section backgrounds added as removable modules in `site/fx/` (Dec 9, 2026).
 - [x] CAGE code confirmed: 27AC9 (Travis, Dec 8, 2026).
 - [x] Certification status confirmed: VOSB/SDVOSB application in with SBA, under review (Travis, Dec 8, 2026).
 - [x] Theme decided: Brand, Travis's colors, over Mono (Travis, Dec 8, 2026).
