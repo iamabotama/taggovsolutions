@@ -41,7 +41,7 @@ To turn the button off later, change `themeSwitcher` to `false`. Both pills disa
 
 `showDraftFieldStandards` controls the **How we run a post.** section. It is `true` for review; set it to `false` to hide the section until Travis confirms the four claims. The section is also marked with an HTML comment in `site/index.html`.
 
-The credentials band shows `[CAGE]` because the client-supplied CAGE value, `277AC9`, is six characters rather than the standard five. Confirm the code on SAM.gov and replace the placeholder before launch. The placeholder is marked with an HTML comment.
+The credentials band and footer show CAGE code `27AC9`, confirmed by Travis on Dec 8, 2026.
 
 The hero carousel opens on the TEGEX vehicle photo, followed by licensed stock photography. Careers uses the TEGEX range-training photo. Company photos live in `site/assets/photos/` as 800 and 1600 px WebP plus a 1600 px JPEG fallback.
 

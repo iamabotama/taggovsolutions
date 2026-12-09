@@ -7,8 +7,6 @@ Last updated: December 9, 2026.
 ## Ready to do now
 
 - [ ] **Retouch the license plate in the car photo.** Replace `site/assets/photos/tegex-patrol-vehicle-*` (800/1600 WebP and the 1600 JPEG) with the edited version.
-- [ ] **Show the real CAGE code.** Replace the `[CAGE]` placeholder in the credentials band with **27AC9** (confirmed by Travis, Dec 8, 2026). Remove the stale HTML comment that references the old six-character value.
-- [ ] **Fix the certification wording.** Travis's VOSB/SDVOSB application is in with SBA and under review (Dec 8, 2026); he is not certified yet. The site must say "veteran-owned small business" in plain language and must not present VOSB or SDVOSB as a held certification.
 
 ## Waiting on Travis
 
@@ -23,6 +21,8 @@ Last updated: December 9, 2026.
 
 ## Done
 
+- [x] CAGE code 27AC9 shown in the credentials band and footer; stale placeholder comment removed (Dec 9, 2026).
+- [x] Certification wording checked: the site says "veteran-owned small business" in plain language only and makes no VOSB/SDVOSB claim (Dec 9, 2026).
 - [x] Car photo added as the first hero slide; range-training photo added to Careers in full color (Dec 9, 2026). The "@BUINOX" line under the door logo is intentional; the license plate text is garbled and Kevin plans to retouch it.
 - [x] Brand is the permanent look: `defaultTheme: "brand"`, `themeSwitcher: false`. Mono remains in the code as a theme (Dec 9, 2026).
 - [x] Animated section backgrounds added as removable modules in `site/fx/` (Dec 9, 2026).
