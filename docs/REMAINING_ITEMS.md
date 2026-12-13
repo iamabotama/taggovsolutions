@@ -24,6 +24,8 @@ Last updated: December 13, 2026.
 
 ## Done
 
+- [x] Slideshow touch fix (Dec 13, 2026): a tap on the hero or Careers photos on a phone used to pause the rotation for good, because touch screens fire "mouseenter" without a "mouseleave". Hover-pause now applies to a real mouse only. `styles.css`, `app.js` and the fx files are now linked with a `?v=` value so phones stop using cached copies; change that value in `index.html` whenever one of those files changes.
+
 - [x] Travis's Dec 13 changes (branch `travis-dec13-changes`): positioning is now "Security, administrative, and facility services" in the hero, page title, descriptions and structured data; Administrative services added as capability card 02 (office management, program support, case management, medical support), Facility services is card 03; the Defend / Deter / Deliver strip is now Analyze / Design / Deliver; his four photos added (hero slides: vehicle, admin, facility maintenance, surveillance, Capitol; the image band uses his camera-feed photo in place of the stock control rooms; Careers rotates admin, range training and custodial photos).
 - [x] Section wording rule (Kevin, Dec 13): each section either names all three service lines, stays generic, or names only the line it is about. Applied to Careers, Contact and the field standards ("How we run a site").
 - [x] Radar effect removed (`fx-surveillance.js` deleted). New `fx/fx-blueprint.js` draws faint floor plans on the hero and Careers. `fx-ballistics.js` stays in the repo but is not loaded. The cyber effect is still on the field standards section.
